@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "django-saas-assistant": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "D:\\VScode Projects\\MCP Servers\\Django MCP\\build\\index.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "@mamounalzyoud/django-mcp-server",
+  "version": "2.0.0",
+  "description": "AI-powered MCP server for autonomous Django development with GitHub Copilot - code analysis, generation, security scanning, and best practices",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "django-mcp-server": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"console.log('Build complete!')\"",
+    "watch": "tsc --watch",
+    "dev": "npm run build && node build/index.js",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "django",
+    "ai",
+    "copilot",
+    "github-copilot",
+    "code-analysis",
+    "security",
+    "automation",
+    "development-tools",
+    "python",
+    "vscode",
+    "ai-assistant",
+    "code-generation",
+    "best-practices"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mamounalzyoud/django-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mamounalzyoud/django-mcp-server/issues"
+  },
+  "homepage": "https://github.com/mamounalzyoud/django-mcp-server#readme",
+  "author": "Mamoun Alzyoud <mamoun@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "chokidar": "^4.0.3",
+    "express": "^4.21.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}

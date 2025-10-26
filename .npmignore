@@ -1,0 +1,37 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+test-django-project/
+*.log
+*.md
+!README.md
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Documentation (except README)
+ARCHITECTURE.md
+AI-FEATURES.md
+DEMO-GUIDE.md
+INDEX.md
+LIVE-DEMO.md
+PROJECT-SUMMARY.md
+QUICK-START.md
+QUICKSTART.md
+SETUP-COMPLETE.md
+
+# GitHub
+.github/
